@@ -25,7 +25,7 @@ cd defilade-uk-macos
 ```bash
 ./scripts/install.sh "/шлях/до/Steam/steamapps/common/Defilade"
 ```
-Також можна завантажити готовий архів `defilade-uk-macos-v1.0.1.zip` із розділу **Releases**, розпакувати його й запустити `./scripts/install.sh` у Терміналі.
+Також можна завантажити готовий архів `defilade-uk-macos-v1.0.1.zip` із розділу **Releases**, або за посиланням [defilade-uk-macos-v1.0.1.zip](https://github.com/Xackspel/defilade-uk-macos/releases/download/v1.0.1/defilade-uk-macos-v1.0.1.zip), потім розпакувати його й запустити `./scripts/install.sh` у Терміналі.
 
 ## Видалення
 ```bash
