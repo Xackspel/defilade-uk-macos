@@ -1,0 +1,2 @@
+78595e74137c2c837b9facc555105dc8e624c8ec22bc462772b8eb29b4865292  defilade-uk-macos-v1.0.1.zip
+de548c1452a7b1cb891d9baf49fa652cf8e4f437c32e358ddf16b0c9726cad84  libgodotsteam.macos.template_release.universal.dylib
