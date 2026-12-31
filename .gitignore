@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Logs & temp files
+*.log
+*.tmp
+misses_uk.tsv
+
+# Release archives
+dist/*.zip
+
+# Built binaries (rebuilt via loader/mac/build_mac.sh or distributed via GitHub Releases)
+# Comment the next line out if you want to track dist/*.dylib in git.
+# dist/*.dylib

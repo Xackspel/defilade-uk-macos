@@ -1,0 +1,583 @@
+[
+  {
+    "regex": "^Loading\\s+(\\d+%)$",
+    "replace": "Завантаження $1",
+    "prefix": "Loading"
+  },
+  {
+    "regex": "^Wave\\s+(\\d+)$",
+    "replace": "Хвиля $1",
+    "prefix": "Wave"
+  },
+  {
+    "regex": "^Round\\s+(\\d+)$",
+    "replace": "Раунд $1",
+    "prefix": "Round"
+  },
+  {
+    "regex": "^Sector\\s+([A-Z0-9]+)$",
+    "replace": "Сектор $1",
+    "prefix": "Sector"
+  },
+  {
+    "regex": "^Players:\\s*(\\d+)\\s*/\\s*(\\d+)$",
+    "replace": "Гравці: $1 / $2",
+    "prefix": "Players:"
+  },
+  {
+    "regex": "^Ammo:\\s*(.+)$",
+    "replace": "Боєприпаси: $1",
+    "prefix": "Ammo:"
+  },
+  {
+    "regex": "^Fuel:\\s*(.+)$",
+    "replace": "Пальне: $1",
+    "prefix": "Fuel:"
+  },
+  {
+    "regex": "^Supply:\\s*(.+)$",
+    "replace": "Постачання: $1",
+    "prefix": "Supply:"
+  },
+  {
+    "regex": "^Score:\\s*(.+)$",
+    "replace": "Рахунок: $1",
+    "prefix": "Score:"
+  },
+  {
+    "regex": "^Version\\s+(.+)$",
+    "replace": "Версія $1",
+    "prefix": "Version"
+  },
+  {
+    "regex": "^EARLY ACCESS\\s*·\\s*(.+)$",
+    "replace": "РАННІЙ ДОСТУП · $1",
+    "prefix": "EARLY ACCESS"
+  },
+  {
+    "regex": "^SKIRMISH RTS\\s*·\\s*(.+)\\s*·\\s*(\\d{2}:\\d{2})\\s*·\\s*(.+)$",
+    "replace": "СУТИЧКА RTS · $1 · $2 · $3",
+    "prefix": "SKIRMISH RTS"
+  },
+  {
+    "regex": "^(\\d+)\\s+EACH\\s*·\\s*(\\d+)\\s+TOTAL$",
+    "replace": "$1 КОЖЕН · $2 УСЬОГО"
+  },
+  {
+    "regex": "^WAVE\\s+(\\d+)$",
+    "replace": "ХВИЛЯ $1",
+    "prefix": "WAVE"
+  },
+  {
+    "regex": "^Your game:\\s+(.+)$",
+    "replace": "Ваша версія: $1",
+    "prefix": "Your game:"
+  },
+  {
+    "regex": "^stops the match for every player\\s*·\\s*(\\d+)\\s+left$",
+    "replace": "зупиняє матч для всіх гравців · залишилось $1",
+    "prefix": "stops the match"
+  },
+  {
+    "regex": "^(\\d+)\\s+MEN\\s+(\\d+)\\s+VEHICLES?\\s+(\\d+)\\s+LEFT\\s*·\\s*(.+)$",
+    "replace": "$1 БІЙЦІВ  $2 ТЕХНІКИ  $3 ЗАЛИШИЛОСЬ · $t4"
+  },
+  {
+    "regex": "^(\\d+)\\s+MEN\\s+(\\d+)\\s+VEHICLES?\\s*·\\s*(.+)$",
+    "replace": "$1 БІЙЦІВ  $2 ТЕХНІКИ · $t3"
+  },
+  {
+    "regex": "^(\\d+)\\s+MEN\\s+(\\d+)\\s+VEH$",
+    "replace": "$1 БІЙЦІВ  $2 ТЕХ"
+  },
+  {
+    "regex": "^(\\d+)\\s+MEN\\s*·\\s*(.+)$",
+    "replace": "$1 БІЙЦІВ · $2"
+  },
+  {
+    "regex": "^BEING TAKEN\\s*(\\d+)\\s*S$",
+    "replace": "ЗАХОПЛЮЄТЬСЯ $1 С",
+    "prefix": "BEING TAKEN"
+  },
+  {
+    "regex": "^(\\d+)\\s+MIN$",
+    "replace": "$1 ХВ"
+  },
+  {
+    "regex": "^(\\d+)\\s+DOWN$",
+    "replace": "$1 ПОРАНЕНО/ЗНИЩЕНО"
+  },
+  {
+    "regex": "^\\+([0-9:]+)\\s+A\\s+WAVE$",
+    "replace": "+$1 ЗА ХВИЛЮ"
+  },
+  {
+    "regex": "^\\+(\\d+%)\\s+A\\s+WAVE$",
+    "replace": "+$1 ЗА ХВИЛЮ"
+  },
+  {
+    "regex": "^Click to put down a\\s+(.+?)\\s+for\\s+(RED|BLUE):\\s*(.+?)\\.\\s*(RED|BLUE)'s general takes it in\\. Right-click puts it away\\.$",
+    "replace": "ЛКМ — поставити $t1 за $t2: $3. Генерал $t4 перебере підрозділ. ПКМ — прибрати.",
+    "prefix": "Click to put down a"
+  },
+  {
+    "regex": "^Click to put down a\\s+(.+?),\\s*shift five, ctrl 25\\. Drag a circle to scatter (.+?)\\. Right-click puts it away\\.$",
+    "replace": "ЛКМ — поставити $t1 (SHIFT — 5, CTRL — 25). Проведіть коло, щоб розкидати решту. ПКМ — прибрати.",
+    "prefix": "Click to put down a"
+  },
+  {
+    "regex": "^KIA\\s*·\\s*(.+?)\\s*·\\s*(.+)$",
+    "replace": "ЗАГИНУВ · $1 · $t2",
+    "prefix": "KIA"
+  },
+  {
+    "regex": "^PROMOTED\\s*·\\s*(.+)$",
+    "replace": "ПІДВИЩЕНО · $1",
+    "prefix": "PROMOTED"
+  },
+  {
+    "regex": "^AUTO\\s+(\\d+\\s*x\\s*\\d+)$",
+    "replace": "АВТО  $1",
+    "prefix": "AUTO"
+  },
+  {
+    "regex": "^TRAINING\\s+(\\d+)\\s*S$",
+    "replace": "ПІДГОТОВКА $1 С",
+    "prefix": "TRAINING"
+  },
+  {
+    "regex": "^(.+?)\\s+TRAINING\\s+(\\d+)s$",
+    "replace": "$t1 · ПІДГОТОВКА $2с"
+  },
+  {
+    "regex": "^\\+([0-9.]+)\\s+SUPPLY\\s+\\+([0-9.]+)\\s+MEN$",
+    "replace": "+$1 ПОСТАЧ.  +$2 ЛЮДЕЙ"
+  },
+  {
+    "regex": "^\\+([0-9.]+)\\s+\\+([0-9.]+)\\s+MEN\\s*·\\s*(\\d+%)\\s+FORWARD$",
+    "replace": "+$1  +$2 ЛЮДЕЙ · $3 ПЕРЕД."
+  },
+  {
+    "regex": "^\\+([0-9.]+)/MIN$",
+    "replace": "+$1/ХВ"
+  },
+  {
+    "regex": "^\\+([0-9.]+)\\s+A\\s+MINUTE\\s+FROM\\s+YOUR\\s+BASES$",
+    "replace": "+$1 ЗА ХВИЛИНУ З ВАШИХ БАЗ"
+  },
+  {
+    "regex": "^\\+([0-9.]+)\\s+A\\s+MINUTE$",
+    "replace": "+$1 ЗА ХВИЛИНУ"
+  },
+  {
+    "regex": "^MANPOWER\\s+(\\d+)$",
+    "replace": "ЖИВА СИЛА $1",
+    "prefix": "MANPOWER"
+  },
+  {
+    "regex": "^(\\d+)\\s+BASE\\s+SUPPLIED$",
+    "replace": "$1 БАЗА НА ПОСТАЧАННІ"
+  },
+  {
+    "regex": "^(\\d+)\\s+BASES\\s+SUPPLIED$",
+    "replace": "$1 БАЗИ НА ПОСТАЧАННІ"
+  },
+  {
+    "regex": "^EMPTY\\s*·\\s*(\\d+)\\s+SEATS$",
+    "replace": "ПОРОЖНЬО · $1 МІСЦЬ",
+    "prefix": "EMPTY"
+  },
+  {
+    "regex": "^DAY\\s+(\\d+)$",
+    "replace": "ДЕНЬ $1",
+    "prefix": "DAY"
+  },
+  {
+    "regex": "^CODE\\s+(.+)$",
+    "replace": "КОД  $1",
+    "prefix": "CODE"
+  },
+  {
+    "regex": "^AIRFIELD\\s+AIR\\s+(\\d+%)$",
+    "replace": "АЕРОДРОМ  АВІАЦІЯ $1",
+    "prefix": "AIRFIELD"
+  },
+  {
+    "regex": "^(\\d+%)\\s+AMMUNITION$",
+    "replace": "$1 БОЄПРИПАСІВ"
+  },
+  {
+    "regex": "^(.+?)\\s*·\\s*NEAR\\s+([A-Z0-9]+)$",
+    "replace": "$t1 · БІЛЯ $2"
+  },
+  {
+    "regex": "^NEAR\\s+([A-Z0-9]+)$",
+    "replace": "БІЛЯ $1",
+    "prefix": "NEAR"
+  },
+  {
+    "regex": "^ON:\\s*(.+)$",
+    "replace": "УВІМК.: $t1",
+    "prefix": "ON:"
+  },
+  {
+    "regex": "^SWITCHED OFF:\\s*(.+)$",
+    "replace": "ВИМК.: $t1",
+    "prefix": "SWITCHED OFF:"
+  },
+  {
+    "regex": "^(\\d+)\\s+of\\s+(\\d+)\\s*·\\s*(.+)$",
+    "replace": "$1 з $2 · $t3"
+  },
+  {
+    "regex": "^Timing,\\s*(\\d+)\\s*s\\s+to\\s+go\\.$",
+    "replace": "Замір, залишилось $1 с.",
+    "prefix": "Timing,"
+  },
+  {
+    "regex": "^Fighting\\.\\s*The\\s+timing\\s+starts\\s+in\\s+(\\d+)\\s*s\\.$",
+    "replace": "Бій. Замір почнеться через $1 с.",
+    "prefix": "Fighting."
+  },
+  {
+    "regex": "^BOARD\\s+(\\d+)\\s*·\\s*(\\d+)\\s*/\\s*(\\d+)\\s+SEATS$",
+    "replace": "ПОСАДКА $1 · $2 / $3 МІСЦЬ",
+    "prefix": "BOARD"
+  },
+  {
+    "regex": "^BOARD\\s+(\\d+)\\s+(\\d+)\\s*/\\s*(\\d+)\\s+SEATS$",
+    "replace": "ПОСАДКА $1  $2 / $3 МІСЦЬ",
+    "prefix": "BOARD"
+  },
+  {
+    "regex": "^ARMY\\s+(\\d+)\\s+OF\\s+(\\d+)$",
+    "replace": "АРМІЯ $1 З $2",
+    "prefix": "ARMY"
+  },
+  {
+    "regex": "^ARMY\\s+FULL\\s+(\\d+/\\d+)$",
+    "replace": "АРМІЯ ПОВНА $1",
+    "prefix": "ARMY"
+  },
+  {
+    "regex": "^CO-OP\\s*·\\s*(\\d+)\\s+of\\s+(\\d+)\\s+in\\s*·\\s*password$",
+    "replace": "КООП · $1 з $2 у грі · пароль",
+    "prefix": "CO-OP"
+  },
+  {
+    "regex": "^CO-OP\\s*·\\s*(\\d+)\\s+of\\s+(\\d+)\\s+in$",
+    "replace": "КООП · $1 з $2 у грі",
+    "prefix": "CO-OP"
+  },
+  {
+    "regex": "^CO-OP\\s*·\\s*(\\d+)\\s+in$",
+    "replace": "КООП · $1 у грі",
+    "prefix": "CO-OP"
+  },
+  {
+    "regex": "^CLICK TO LINK HERE\\s*·\\s*(\\d+)\\s*M$",
+    "replace": "КЛІК — З'ЄДНАТИ ТУТ · $1 М",
+    "prefix": "CLICK TO LINK"
+  },
+  {
+    "regex": "^CLICK TO LINK HERE\\s+(\\d+)\\s*M$",
+    "replace": "КЛІК — З'ЄДНАТИ ТУТ  $1 М",
+    "prefix": "CLICK TO LINK"
+  },
+  {
+    "regex": "^COMING\\s+(\\d+)\\s*S$",
+    "replace": "ПРИБУТТЯ $1 С",
+    "prefix": "COMING"
+  },
+  {
+    "regex": "^TAKING\\s+(\\d+)s$",
+    "replace": "ЗАХОПЛЕННЯ $1с",
+    "prefix": "TAKING"
+  },
+  {
+    "regex": "^(\\d+)\\s+GUNS\\s*·\\s*(\\d+)\\s+ROUNDS$",
+    "replace": "$1 ГАРМ. · $2 ПОСТР."
+  },
+  {
+    "regex": "^(\\d+)\\s+ROUNDS$",
+    "replace": "$1 ПОСТР."
+  },
+  {
+    "regex": "^(\\d+)\\s+M\\s+DUG$",
+    "replace": "$1 М ВИКОПАНО"
+  },
+  {
+    "regex": "^(\\d+%)\\s+DUG$",
+    "replace": "$1 ВИКОПАНО"
+  },
+  {
+    "regex": "^(\\d+)\\s+HITS\\s+TAKEN$",
+    "replace": "$1 ВЛУЧАНЬ"
+  },
+  {
+    "regex": "^1\\s+HIT\\s+TAKEN$",
+    "replace": "1 ВЛУЧАННЯ"
+  },
+  {
+    "regex": "^([+-]\\d+)\\s+SUPPLY\\s*·\\s*(.+?)\\s+TAKEN IN AT THEIR BASE$",
+    "replace": "$1 ПОСТАЧ. · $2 У ПОЛОНІ НА ЇХНІЙ БАЗІ"
+  },
+  {
+    "regex": "^([+-]\\d+)\\s+SUPPLY\\s*·\\s*(.+?)\\s+TAKEN IN$",
+    "replace": "$1 ПОСТАЧ. · $2 У ПОЛОНІ"
+  },
+  {
+    "regex": "^([+-]\\d+)\\s+SUPPLY$",
+    "replace": "$1 ПОСТАЧ."
+  },
+  {
+    "regex": "^\\+(\\d+)\\s+A\\s+MINUTE\\s*·\\s*(x[0-9.]+)\\s+A\\s+DELIVERY$",
+    "replace": "+$1/ХВ · $2 ЗА РЕЙС"
+  },
+  {
+    "regex": "^\\+(\\d+)\\s+A\\s+MINUTE\\s+A\\s+LORRY$",
+    "replace": "+$1/ХВ НА ВАНТАЖІВКУ"
+  },
+  {
+    "regex": "^\\+(\\d+)\\s+MEN\\s+A\\s+MINUTE\\s+EACH$",
+    "replace": "+$1 БІЙЦІВ/ХВ КОЖНА"
+  },
+  {
+    "regex": "^\\+(\\d+%)\\s+ON\\s+EVERY\\s+LOAD$",
+    "replace": "+$1 ДО КОЖНОГО РЕЙСУ"
+  },
+  {
+    "regex": "^(\\d+)\\s+OF\\s+(\\d+)\\s+\\+(\\d+)\\s+TRAINING$",
+    "replace": "$1 З $2  +$3 ГОТ."
+  },
+  {
+    "regex": "^(\\d+)\\s+OF\\s+(\\d+)$",
+    "replace": "$1 З $2"
+  },
+  {
+    "regex": "^(\\d+\\s*/\\s*\\d+)\\s+\\+(\\d+)\\s+COMING$",
+    "replace": "$1  +$2 У ДОРОЗІ"
+  },
+  {
+    "regex": "^(\\d+\\s*/\\s*\\d+)\\s+COMING$",
+    "replace": "$1 У ДОРОЗІ"
+  },
+  {
+    "regex": "^(\\d+)\\s*/\\s*(\\d+)\\s+XP$",
+    "replace": "$1 / $2 ДОСВ."
+  },
+  {
+    "regex": "^(\\d+)\\s+XP$",
+    "replace": "$1 ДОСВ."
+  },
+  {
+    "regex": "^(GUNNER|OBSERVER|DRONE PILOT)\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "$t1  $2"
+  },
+  {
+    "regex": "^(\\d+)\\s+MORE$",
+    "replace": "ЩЕ $1"
+  },
+  {
+    "regex": "^(\\d+)\\s+HELD$",
+    "replace": "$1 УТРИМ."
+  },
+  {
+    "regex": "^(\\d+)\\s+HULLS?$",
+    "replace": "$1 ТЕХН."
+  },
+  {
+    "regex": "^(\\d+)\\s+DRONES?$",
+    "replace": "$1 ДРОН."
+  },
+  {
+    "regex": "^1\\s+MAN$",
+    "replace": "1 БОЄЦЬ"
+  },
+  {
+    "regex": "^(\\d+)\\s+MEN$",
+    "replace": "$1 БІЙЦІВ"
+  },
+  {
+    "regex": "^(\\d+)\\s*·\\s*1\\s+MAN$",
+    "replace": "$1 · 1 БОЄЦЬ"
+  },
+  {
+    "regex": "^(\\d+)\\s*·\\s*(\\d+)\\s+MEN$",
+    "replace": "$1 · $2 БІЙЦІВ"
+  },
+  {
+    "regex": "^SQUAD\\s+(\\d+)$",
+    "replace": "ВІДДІЛЕННЯ $1",
+    "prefix": "SQUAD"
+  },
+  {
+    "regex": "^(\\d+)\\s+SUPPLY$",
+    "replace": "$1 ПОСТАЧАННЯ"
+  },
+  {
+    "regex": "^in FRONTLINES it costs (\\d+) supply$",
+    "replace": "у ЛІНІЇ ФРОНТУ коштує $1 постачання",
+    "prefix": "in FRONTLINES"
+  },
+  {
+    "regex": "^in FRONTLINES it costs (\\d+) supply and (\\d+) MEN$",
+    "replace": "у ЛІНІЇ ФРОНТУ коштує $1 постачання і $2 БІЙЦІВ",
+    "prefix": "in FRONTLINES"
+  },
+  {
+    "regex": "^FULL\\s*·\\s*(\\d+\\s*/\\s*\\d+)$",
+    "replace": "ПОВНО · $1",
+    "prefix": "FULL"
+  },
+  {
+    "regex": "^FULL\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "ПОВНО  $1",
+    "prefix": "FULL"
+  },
+  {
+    "regex": "^SECTION\\s+(\\d+)$",
+    "replace": "ВІДДІЛЕННЯ $1",
+    "prefix": "SECTION"
+  },
+  {
+    "regex": "^ROAD\\s+(~?\\d+)\\s*M$",
+    "replace": "ДОРОГА $1 М",
+    "prefix": "ROAD"
+  },
+  {
+    "regex": "^ROUND TRIP\\s+(\\d+)\\s*S\\s*·\\s*AMMO\\s+(x[0-9.]+)$",
+    "replace": "РЕЙС $1 С · БК $2",
+    "prefix": "ROUND TRIP"
+  },
+  {
+    "regex": "^(\\d+)\\s+OF\\s+(\\d+)\\s+TOWNS\\s+HELD$",
+    "replace": "УТРИМАНО $1 З $2 МІСТЕЧОК"
+  },
+  {
+    "regex": "^ALT\\s+(\\d+)M$",
+    "replace": "ВИС $1М",
+    "prefix": "ALT"
+  },
+  {
+    "regex": "^LINKS HERE\\s*·\\s*(\\d+)\\s*M$",
+    "replace": "З'ЄДНАННЯ ТУТ · $1 М",
+    "prefix": "LINKS HERE"
+  },
+  {
+    "regex": "^LINKS HERE\\s+(\\d+)\\s*M$",
+    "replace": "З'ЄДНАННЯ ТУТ  $1 М",
+    "prefix": "LINKS HERE"
+  },
+  {
+    "regex": "^LINKS TO THE FOB\\s+(\\d+)\\s*M$",
+    "replace": "З'ЄДНАННЯ ДО FOB  $1 М",
+    "prefix": "LINKS TO THE FOB"
+  },
+  {
+    "regex": "^match time\\s+(\\d{2}:\\d{2})$",
+    "replace": "час бою  $1",
+    "prefix": "match time"
+  },
+  {
+    "regex": "^MORTAR CREW\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "МІНОМЕТНА ОБСЛУГА  $1",
+    "prefix": "MORTAR CREW"
+  },
+  {
+    "regex": "^FOB(\\d+)\\s+LIVE\\s+AMMO\\s+(\\d+%)$",
+    "replace": "FOB$1   АКТИВНИЙ   БК $2",
+    "prefix": "FOB"
+  },
+  {
+    "regex": "^ENEMY FOB\\s+LAST SEEN\\s+(.+)$",
+    "replace": "ВОРОЖИЙ FOB   ОСТАННІЙ РАЗ $1",
+    "prefix": "ENEMY FOB"
+  },
+  {
+    "regex": "^TOWN HELD\\s+(\\+\\d+%)$",
+    "replace": "МІСТЕЧКО УТРИМАНО  $1",
+    "prefix": "TOWN HELD"
+  },
+  {
+    "regex": "^LINKED\\s+(\\d+)\\s*M$",
+    "replace": "З'ЄДНАНО  $1 М",
+    "prefix": "LINKED"
+  },
+  {
+    "regex": "^RE-ARM\\s+(\\d+)\\s+(\\d+\\s*/\\s*\\d+)\\s+CRATES$",
+    "replace": "ПЕРЕЗАРЯДКА $1   $2 ЯЩИКІВ БК",
+    "prefix": "RE-ARM"
+  },
+  {
+    "regex": "^INTO THE PIT\\s+(.+)$",
+    "replace": "В ОКОП  $1",
+    "prefix": "INTO THE PIT"
+  },
+  {
+    "regex": "^FACING\\s+(.+?)\\s+RELEASE TO PLACE$",
+    "replace": "НАПРЯМОК $1  ВІДПУСТІТЬ ДЛЯ ВСТАНОВЛЕННЯ",
+    "prefix": "FACING"
+  },
+  {
+    "regex": "^\\+(\\d+)\\s+MEN$",
+    "replace": "+$1 БІЙЦІВ"
+  },
+  {
+    "regex": "^1v1\\s*·\\s*(.+)$",
+    "replace": "1v1  ·  $t1",
+    "prefix": "1v1"
+  },
+  {
+    "regex": "^(\\d{1,2})\\s+(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)$",
+    "replace": "$1 $t2"
+  },
+  {
+    "regex": "^FPV\\s+BLUE_(\\d+)$",
+    "replace": "FPV  СИНІЙ_$1",
+    "prefix": "FPV"
+  },
+  {
+    "regex": "^SAVED\\s*·\\s*(\\d+)$",
+    "replace": "ЗБЕРЕЖЕНО · $1",
+    "prefix": "SAVED"
+  },
+  {
+    "regex": "^Save over\\s+(\\d+)\\s*\\((.+?)\\)\\?\\s*What it holds now is replaced by this battle\\.$",
+    "replace": "Перезаписати $1 ($t2)? Поточне збереження буде замінено цим боєм.",
+    "prefix": "Save over"
+  },
+  {
+    "regex": "^Skirmish RTS\\s*·\\s*(.+?)\\s*·\\s*played\\s+(\\d{2}:\\d{2})$",
+    "replace": "Сутичка RTS · $t1 · зіграно $2",
+    "prefix": "Skirmish RTS"
+  },
+  {
+    "regex": "^NO MEN\\s+(\\d+:\\d{2})$",
+    "replace": "НЕМАЄ ЛЮДЕЙ  $1",
+    "prefix": "NO MEN"
+  },
+  {
+    "regex": "^MEN/MIN\\s+POINT\\s+([A-Z0-9]+)$",
+    "replace": "ЛЮДЕЙ/ХВ  ТОЧКА $1",
+    "prefix": "MEN/MIN"
+  },
+  {
+    "regex": "^(\\d+)\\s+OF\\s+(\\d+)\\s+ALIVE$",
+    "replace": "$1 З $2 ЖИВИХ"
+  },
+  {
+    "regex": "^(\\d+-\\d+)\\s+M\\s+UP\\s*·\\s*(\\d+)\\s+ROUNDS$",
+    "replace": "$1 М ВГОРУ · $2 ПОСТР."
+  },
+  {
+    "regex": "^LINKS TO THE FOB\\s+(\\d+)\\s*M\\s+TRENCH\\s+(\\d+)\\s*M\\s+UNDER A ROAD$",
+    "replace": "ДО FOB  $1 М  ОКОП $2 М  ПІД ДОРОГОЮ",
+    "prefix": "LINKS TO THE FOB"
+  },
+  {
+    "regex": "^LINKS TO THE FOB\\s+(\\d+)\\s*M\\s+TRENCH\\s+(\\d+)\\s*M$",
+    "replace": "ДО FOB  $1 М  ОКОП $2 М",
+    "prefix": "LINKS TO THE FOB"
+  }
+]
