@@ -17,7 +17,7 @@
 
 ## Встановлення
 ```bash
-git clone https://github.com/<your-username>/defilade-uk-macos.git
+git clone https://github.com/Xackspel/defilade-uk-macos.git
 cd defilade-uk-macos
 ./scripts/install.sh
 ```
